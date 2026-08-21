@@ -1,0 +1,7 @@
+# dsh-search-submit bundle patch.
+# Non-secret defaults only. Secrets use env vars (INDEXNOW_KEY, BAIDU_PUSH_*,
+# GOOGLE_INDEXING_CREDENTIALS). Users can also edit allowedHosts etc. in
+# Settings → 搜索提交, which persists under settings.yaml namespace search-submit.
+- insert:
+    - id: search-submit
+      name: dsh-search-submit
